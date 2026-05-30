@@ -1,5 +1,3 @@
-# Core Architecture: Atlas and Magic Bitboards
-
 In chess programming, the speed of the engine is heavily bound by how fast it can generate legal moves and evaluate attacks. To achieve maximum performance, our engine relies on massive precomputation and bitwise arithmetic. 
 
 The `Atlas.h` and `MagicNumbers.h` files form the foundational "brain" of the engine, providing $O(1)$ (constant time) lookups for almost all move generation tasks.
