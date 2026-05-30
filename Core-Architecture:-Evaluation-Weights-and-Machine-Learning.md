@@ -1,5 +1,3 @@
-# Core Architecture: Evaluation Weights and Machine Learning
-
 In the early days of computer chess, developers manually guessed the value of a Knight (e.g., 300 centipawns) and blindly tweaked Piece-Square Tables (PSTs) based on intuition. Modern chess engines rely on **Data Science and Machine Learning**. 
 
 The files `EvalWeights.h`, `WeightsIO.h`, and `Tuner.h` form a closed-loop system that allows the engine to autonomously "learn" the optimal positional values by analyzing millions of historical chess positions using calculus and statistical regression.
