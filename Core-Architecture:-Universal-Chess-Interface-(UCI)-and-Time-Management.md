@@ -1,5 +1,3 @@
-# Core Architecture: Universal Chess Interface (UCI) & Time Management
-
 A chess engine is mathematically useless if it cannot communicate its findings. Modern chess engines do not have built-in graphical boards; they are "console applications" that act as servers. A GUI (like Lichess, CuteChess, or Arena) acts as the client. 
 
 The `uci_main.cpp` file implements the **Universal Chess Interface (UCI)**, the global standard protocol for engine-GUI communication. It is responsible for text translation, asynchronous thread management, and time allocation.
