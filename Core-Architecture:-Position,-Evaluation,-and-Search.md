@@ -1,5 +1,3 @@
-# Core Architecture: Position, Evaluation, and Search
-
 The `Position.h` file represents the heart and brain of the chess engine. It is responsible for three monumental tasks:
 1. **State Management**: Keeping track of where pieces are and how they move.
 2. **Static Evaluation**: Guessing who is winning in a specific position without looking ahead.
