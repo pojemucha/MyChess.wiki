@@ -1,5 +1,3 @@
-# Core Architecture: Graphical User Interface (GUI) & SFML Integration
-
 While the UCI protocol (`uci_main.cpp`) allows the engine to talk to external software, `main.cpp` provides a built-in, standalone visual interface. Built using the **Simple and Fast Multimedia Library (SFML)**, this module is responsible for rendering the chessboard, managing user interactions, and executing the engine's search tree asynchronously.
 
 Because SFML is a low-level graphics API (it provides windows and shapes, but no buttons or sliders), the entire UI widget system is custom-built from scratch.
